@@ -484,7 +484,7 @@
               {
                 "Type": "TextArea",
                 "Name": "speed_unit",
-                "X": 132,
+                "X": 127,
                 "Y": 139,
                 "Width": 56,
                 "Height": 40,
@@ -549,6 +549,7 @@
                 "Y": 40,
                 "Width": 88,
                 "Height": 85,
+                "LockPosition": true,
                 "TextId": "__SingleUse_GEXS",
                 "TextRotation": "0",
                 "Color": {
@@ -648,6 +649,7 @@
             "Y": 280,
             "Width": 240,
             "Height": 140,
+            "Visible": false,
             "LockPosition": true,
             "Components": [
               {
@@ -695,6 +697,52 @@
                 "Height": 42,
                 "LockPosition": true,
                 "TextId": "__SingleUse_57JH",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                }
+              }
+            ]
+          },
+          {
+            "Type": "Container",
+            "Name": "tsr",
+            "Y": 280,
+            "Width": 240,
+            "Height": 140,
+            "LockPosition": true,
+            "Components": [
+              {
+                "Type": "TextArea",
+                "Name": "tsr_value",
+                "X": 75,
+                "Y": 40,
+                "Width": 88,
+                "Height": 85,
+                "LockPosition": true,
+                "TextId": "__SingleUse_XZYR",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 255,
+                  "Green": 255,
+                  "Blue": 255
+                },
+                "Wildcard1": {
+                  "TextId": "tsr_value",
+                  "UseBuffer": true,
+                  "BufferSize": 10
+                }
+              },
+              {
+                "Type": "TextArea",
+                "Name": "tsr_title",
+                "Y": 13,
+                "Width": 240,
+                "Height": 42,
+                "LockPosition": true,
+                "TextId": "__SingleUse_1O62",
                 "TextRotation": "0",
                 "Color": {
                   "Red": 255,

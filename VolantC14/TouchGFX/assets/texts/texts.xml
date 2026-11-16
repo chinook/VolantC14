@@ -6,6 +6,12 @@
   <Texts>
     <TextGroup Id="Group1" />
     <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_1O62" Alignment="Center" TypographyId="Default">
+        <Translation Language="GB">TSR</Translation>
+      </Text>
+      <Text Id="__SingleUse_XZYR" Alignment="Center" TypographyId="Typography_00">
+        <Translation Language="GB">&lt;0&gt;</Translation>
+      </Text>
       <Text Id="__SingleUse_ZLZ8" Alignment="Center" TypographyId="Default">
         <Translation Language="GB">&lt;0&gt;</Translation>
       </Text>

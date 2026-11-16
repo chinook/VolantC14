@@ -85,6 +85,9 @@ protected:
     touchgfx::TextArea pitch_unit;
     touchgfx::TextAreaWithOneWildcard pitch_value;
     touchgfx::TextArea pitch_title;
+    touchgfx::Container tsr;
+    touchgfx::TextAreaWithOneWildcard tsr_value;
+    touchgfx::TextArea tsr_title;
     touchgfx::Container fps;
     touchgfx::TextAreaWithOneWildcard fps_counter_value;
     touchgfx::TextArea fps_counter;
@@ -112,6 +115,8 @@ protected:
     touchgfx::Unicode::UnicodeChar efficiency_valueBuffer[EFFICIENCY_VALUE_SIZE];
     static const uint16_t PITCH_VALUE_SIZE = 10;
     touchgfx::Unicode::UnicodeChar pitch_valueBuffer[PITCH_VALUE_SIZE];
+    static const uint16_t TSR_VALUE_SIZE = 10;
+    touchgfx::Unicode::UnicodeChar tsr_valueBuffer[TSR_VALUE_SIZE];
     static const uint16_t FPS_COUNTER_VALUE_SIZE = 10;
     touchgfx::Unicode::UnicodeChar fps_counter_valueBuffer[FPS_COUNTER_VALUE_SIZE];
     static const uint16_t BATTERIE_VALUE_SIZE = 10;

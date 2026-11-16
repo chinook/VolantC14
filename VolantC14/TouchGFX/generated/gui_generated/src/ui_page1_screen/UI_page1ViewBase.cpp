@@ -174,7 +174,7 @@ UI_page1ViewBase::UI_page1ViewBase()
     add(direction_wind_turb);
 
     speed.setPosition(240, 119, 310, 200);
-    speed_unit.setPosition(132, 139, 56, 40);
+    speed_unit.setPosition(127, 139, 56, 40);
     speed_unit.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     speed_unit.setLinespacing(0);
     speed_unit.setTypedText(touchgfx::TypedText(T___SINGLEUSE_NCUI));
@@ -237,6 +237,7 @@ UI_page1ViewBase::UI_page1ViewBase()
     add(efficiency);
 
     pitch.setPosition(0, 280, 240, 140);
+    pitch.setVisible(false);
     pitch_unit.setPosition(164, 67, 20, 40);
     pitch_unit.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     pitch_unit.setLinespacing(0);
@@ -258,6 +259,23 @@ UI_page1ViewBase::UI_page1ViewBase()
     pitch.add(pitch_title);
 
     add(pitch);
+
+    tsr.setPosition(0, 280, 240, 140);
+    tsr_value.setPosition(75, 40, 88, 85);
+    tsr_value.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
+    tsr_value.setLinespacing(0);
+    Unicode::snprintf(tsr_valueBuffer, TSR_VALUE_SIZE, "%s", touchgfx::TypedText(T_TSR_VALUE).getText());
+    tsr_value.setWildcard(tsr_valueBuffer);
+    tsr_value.setTypedText(touchgfx::TypedText(T___SINGLEUSE_XZYR));
+    tsr.add(tsr_value);
+
+    tsr_title.setPosition(0, 13, 240, 42);
+    tsr_title.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
+    tsr_title.setLinespacing(0);
+    tsr_title.setTypedText(touchgfx::TypedText(T___SINGLEUSE_1O62));
+    tsr.add(tsr_title);
+
+    add(tsr);
 
     fps.setPosition(550, 428, 250, 50);
     fps_counter_value.setPosition(77, 0, 38, 42);

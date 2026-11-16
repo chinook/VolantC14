@@ -10,6 +10,8 @@ KEEP extern const uint32_t indicesGb[] TEXT_LOCATION_FLASH_ATTRIBUTE;
 // Remap all strings
 TEXT_LOCATION_FLASH_PRAGMA
 KEEP extern const uint32_t indicesGb[] TEXT_LOCATION_FLASH_ATTRIBUTE = {
+    225, // T___SINGLEUSE_1O62: "TSR"
+    215, // T___SINGLEUSE_XZYR: "<>"
     215, // T___SINGLEUSE_ZLZ8: "<>"
     215, // T___SINGLEUSE_L9FP: "<>"
     215, // T___SINGLEUSE_ZF6Z: "<>"
