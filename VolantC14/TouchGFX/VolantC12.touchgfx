@@ -469,6 +469,22 @@
                   "Green": 255,
                   "Blue": 255
                 }
+              },
+              {
+                "Type": "TextArea",
+                "Name": "not_pressed_text",
+                "X": 100,
+                "Y": 210,
+                "Width": 120,
+                "Height": 50,
+                "LockPosition": true,
+                "TextId": "__SingleUse_SIP7",
+                "TextRotation": "0",
+                "Color": {
+                  "Red": 255
+                },
+                "LineSpacing": -10,
+                "WideTextAction": 1
               }
             ]
           },

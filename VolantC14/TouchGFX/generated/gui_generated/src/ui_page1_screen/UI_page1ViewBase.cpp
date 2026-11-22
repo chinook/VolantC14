@@ -171,6 +171,13 @@ UI_page1ViewBase::UI_page1ViewBase()
     direction_title.setTypedText(touchgfx::TypedText(T___SINGLEUSE_F7YL));
     direction_wind_turb.add(direction_title);
 
+    not_pressed_text.setPosition(100, 210, 120, 50);
+    not_pressed_text.setColor(touchgfx::Color::getColorFromRGB(255, 0, 0));
+    not_pressed_text.setLinespacing(-10);
+    not_pressed_text.setWideTextAction(WIDE_TEXT_WORDWRAP);
+    not_pressed_text.setTypedText(touchgfx::TypedText(T___SINGLEUSE_SIP7));
+    direction_wind_turb.add(not_pressed_text);
+
     add(direction_wind_turb);
 
     speed.setPosition(240, 119, 310, 200);

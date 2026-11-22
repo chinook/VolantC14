@@ -6,6 +6,9 @@
   <Texts>
     <TextGroup Id="Group1" />
     <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_SIP7" Alignment="Center" TypographyId="Typography_01">
+        <Translation Language="GB">Not Pressed</Translation>
+      </Text>
       <Text Id="__SingleUse_1O62" Alignment="Center" TypographyId="Default">
         <Translation Language="GB">TSR</Translation>
       </Text>
@@ -293,5 +296,6 @@
   <Typographies>
     <Typography Id="Default" Font="consolab.ttf" Size="35" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacterRanges="32-126" />
     <Typography Id="Typography_00" Font="consolab.ttf" Size="80" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="0123456789.-" />
+    <Typography Id="Typography_01" Font="verdana.ttf" Size="25" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" />
   </Typographies>
 </TextDatabase>

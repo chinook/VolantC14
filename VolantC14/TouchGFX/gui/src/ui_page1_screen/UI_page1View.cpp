@@ -49,9 +49,8 @@ void UI_page1View::update_turb_dir_value(float turb_dir_value_temps)
 	if (turb_dir_value_temps <= -998.0f)
 	{
 		Unicode::strncpy(mast_valueBuffer, "--", MAST_VALUE_SIZE);
-
-		/* Pas calibre : on cache l'aiguille du mat (comme le "--"). */
 		gauge2.setVisible(false);
+		not_pressed_text.setVisible(true);
 	}
 	else
 	{
@@ -66,9 +65,11 @@ void UI_page1View::update_turb_dir_value(float turb_dir_value_temps)
 
 		gauge2.setVisible(true);
 		gauge2.updateValue((int)(mast_gauge + 0.5f), 0);
+		not_pressed_text.setVisible(false);
 	}
 	mast_value.invalidate();
 	gauge2.invalidate();
+	not_pressed_text.invalidate();
 }
 
 /* NOTE : debug_log_1..4_value et change_the_name n'ont pas de widget sur la

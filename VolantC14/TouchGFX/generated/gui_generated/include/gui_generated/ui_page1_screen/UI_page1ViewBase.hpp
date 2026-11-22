@@ -70,6 +70,7 @@ protected:
     touchgfx::TextAreaWithOneWildcard wind_dir_value;
     touchgfx::TextArea wind_dir_title;
     touchgfx::TextArea direction_title;
+    touchgfx::TextArea not_pressed_text;
     touchgfx::Container speed;
     touchgfx::TextArea speed_unit;
     touchgfx::TextAreaWithOneWildcard speed_value;
