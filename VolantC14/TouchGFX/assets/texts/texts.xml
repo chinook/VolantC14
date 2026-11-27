@@ -70,7 +70,7 @@
         <Translation Language="GB">WIND SPEED</Translation>
       </Text>
       <Text Id="__SingleUse_1QM2" Alignment="Center" TypographyId="Default">
-        <Translation Language="GB">BATTERIE</Translation>
+        <Translation Language="GB">EFFICIENCY</Translation>
       </Text>
       <Text Id="__SingleUse_F3RA" Alignment="Right" TypographyId="Default">
         <Translation Language="GB">%</Translation>

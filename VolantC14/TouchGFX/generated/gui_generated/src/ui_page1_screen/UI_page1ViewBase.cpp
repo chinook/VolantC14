@@ -203,7 +203,7 @@ UI_page1ViewBase::UI_page1ViewBase()
 
     add(speed);
 
-    gear.setPosition(0, 141, 238, 137);
+    gear.setPosition(0, 2, 238, 137);
     gear_value.setPosition(76, 40, 88, 85);
     gear_value.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     gear_value.setLinespacing(0);
@@ -221,6 +221,7 @@ UI_page1ViewBase::UI_page1ViewBase()
     add(gear);
 
     efficiency.setPosition(0, 0, 238, 141);
+    efficiency.setVisible(false);
     efficiency_unit.setPosition(141, 70, 20, 40);
     efficiency_unit.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     efficiency_unit.setLinespacing(0);
@@ -244,7 +245,6 @@ UI_page1ViewBase::UI_page1ViewBase()
     add(efficiency);
 
     pitch.setPosition(0, 280, 240, 140);
-    pitch.setVisible(false);
     pitch_unit.setPosition(164, 67, 20, 40);
     pitch_unit.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     pitch_unit.setLinespacing(0);
@@ -267,7 +267,7 @@ UI_page1ViewBase::UI_page1ViewBase()
 
     add(pitch);
 
-    tsr.setPosition(0, 280, 240, 140);
+    tsr.setPosition(0, 140, 240, 140);
     tsr_value.setPosition(75, 40, 88, 85);
     tsr_value.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     tsr_value.setLinespacing(0);
@@ -285,7 +285,7 @@ UI_page1ViewBase::UI_page1ViewBase()
     add(tsr);
 
     fps.setPosition(550, 428, 250, 50);
-    fps_counter_value.setPosition(77, 0, 38, 42);
+    fps_counter_value.setPosition(66, 0, 60, 42);
     fps_counter_value.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     fps_counter_value.setLinespacing(0);
     Unicode::snprintf(fps_counter_valueBuffer, FPS_COUNTER_VALUE_SIZE, "%s", touchgfx::TypedText(T_FPS_COUNTER_VALUE).getText());
@@ -293,7 +293,7 @@ UI_page1ViewBase::UI_page1ViewBase()
     fps_counter_value.setTypedText(touchgfx::TypedText(T___SINGLEUSE_RIB5));
     fps.add(fps_counter_value);
 
-    fps_counter.setPosition(121, 0, 57, 42);
+    fps_counter.setPosition(128, 0, 57, 42);
     fps_counter.setColor(touchgfx::Color::getColorFromRGB(255, 255, 255));
     fps_counter.setLinespacing(0);
     fps_counter.setTypedText(touchgfx::TypedText(T___SINGLEUSE_TVWU));

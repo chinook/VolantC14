@@ -553,7 +553,7 @@
           {
             "Type": "Container",
             "Name": "gear",
-            "Y": 141,
+            "Y": 2,
             "Width": 238,
             "Height": 137,
             "LockPosition": true,
@@ -601,6 +601,7 @@
             "Name": "efficiency",
             "Width": 238,
             "Height": 141,
+            "Visible": false,
             "LockPosition": true,
             "Components": [
               {
@@ -665,7 +666,6 @@
             "Y": 280,
             "Width": 240,
             "Height": 140,
-            "Visible": false,
             "LockPosition": true,
             "Components": [
               {
@@ -725,7 +725,7 @@
           {
             "Type": "Container",
             "Name": "tsr",
-            "Y": 280,
+            "Y": 140,
             "Width": 240,
             "Height": 140,
             "LockPosition": true,
@@ -780,8 +780,8 @@
               {
                 "Type": "TextArea",
                 "Name": "fps_counter_value",
-                "X": 77,
-                "Width": 38,
+                "X": 66,
+                "Width": 60,
                 "Height": 42,
                 "LockPosition": true,
                 "TextId": "__SingleUse_RIB5",
@@ -800,7 +800,7 @@
               {
                 "Type": "TextArea",
                 "Name": "fps_counter",
-                "X": 121,
+                "X": 128,
                 "Width": 57,
                 "Height": 42,
                 "LockPosition": true,
